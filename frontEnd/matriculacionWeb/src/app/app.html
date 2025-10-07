@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,38 +5,37 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="app.css">
   <title>Matriculacion.</title>
-
 </head>
 <body>
-  <body>
-  <header>
-    <h1>PSIS - Inscripciones</h1>
-  </header>
 
-  <main>
-    <h2>Bienvenida o Bienvenido</h2>
-    <p>Selecciona Registrate o inicia sesion para matricularte.</p>
-    <div class="botones-nav">
-      <!-- Login: ruta interna de Angular -->
-      <button routerLink="/login-forms-main/login.html">Iniciar sesión</button>
+  
+  
+    <header>
+      <h1>PSIS - Inscripciones</h1>
+    </header>
 
-      <!-- Cursos: PDF del backend en nueva pestaña -->
-      <a href="http://127.0.0.1:8000/api/courses/report-pdf-all/" target="_blank" rel="noopener">
-        <button>Cursos</button>
-      </a>
+    <main>
+      <h2>Bienvenida o Bienvenido</h2>
+      <p>Selecciona Registrate o inicia sesion para matricularte.</p>
+      <div class="botones-nav">
+        <button class="login100-form-btn" routerLink="/login">Iniciar sesión</button>
+        
+        <a href="http://127.0.0.1:8000/api/courses/report-pdf-all/" target="_blank" rel="noopener">
+          <button>Cursos</button>
+        </a>
 
-      <!-- Matriculación: el PDF que corresponda -->
-      <a href="" target="_blank" rel="noopener">
-        <button>Matriculación</button>
-      </a>
-      <button routerLink="/register">Registrarse</button>
-    </div>
-  </main>
+        <a href="" target="_blank" rel="noopener">
+          <button>Matriculación</button>
+        </a>
+        
+        <button routerLink="/register">Registrarse</button>
+      </div>
+    </main>
 
+  
   <footer>
     <p>© 2025 PSIS Universidad - Todos los derechos reservados</p>
   </footer>
-</body>
 
 </body>
 </html>
